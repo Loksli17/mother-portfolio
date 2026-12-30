@@ -1,11 +1,9 @@
 
 <script setup lang="ts">
 
-    import H2       from '../global/H2.vue';
-    import H3       from '../global/H3.vue';
-    import P        from '../global/P.vue';
-    import tools    from '~/data/tools';
-    import ToolItem from './ToolItem.vue';
+    import H2 from '../global/H2.vue';
+    import H3 from '../global/H3.vue';
+    import P  from '../global/P.vue';
 
 </script>
 
@@ -152,31 +150,8 @@
                 w-1024:text-[18px]
             ">
 
-                <P :text="'Я более 25 лет создаю рекламную продукцию для разного бизнеса. Монтирую видео-ролики, создаю баннеры, визитки и логотипы.'"></P>
-                <P :text="'Работаю в рекламном агентстве. Есть опыт работы на телевидении.'"></P>
-
-            </div>
-
-
-            <div class="grid gap-6 w-1024:gap-3">
-
-                <H3 :text="'Инструменты'"></H3>
-
-                <div class="
-                    grid 
-                    grid-flow-col 
-                    auto-cols-[85px] 
-                    gap-[30px] 
-                    w-1024:auto-cols-[50px] 
-                    w-1024:gap-[18px]
-                    items-center
-                ">
-
-                    <div v-for="tool in tools">
-                        <ToolItem :tool="tool"></ToolItem>
-                    </div>
-            
-                </div>
+                <P :text="'Более 25 лет создаю рекламную продукцию для разного бизнеса. Монтирую видео-ролики, создаю баннеры, визитки и логотипы.'"></P>
+                <P class="pt-5 w-1280:pt-3" :text="'Большой опыт работы на телевидении. Сейчас работаю как самозанятая.'"></P>
 
             </div>
 
