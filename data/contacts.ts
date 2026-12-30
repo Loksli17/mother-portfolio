@@ -5,11 +5,19 @@ import type { IContact } from "~/types";
 const contacts: Array<IContact> = 
 [
     {
-        name   : 'Telegram',
-        link   : 'https://t.me/Svetlana_Mi6',
-        img    : 'tg.png',
-        text   : 't.me/Svetlana_Mi6',
-        copyMsg: 'Аккаунт Telegram был скопирован',
+        name   : 'Max',
+        link   : 'https://max.ru/u/f9LHodD0cOL8T0Bs1sVX4jjsJu0urFE477Jp4VVrpkJ2RLBRq8pSUxkw2J8',
+        img    : 'max.png',
+        text   : 'https://clck.ru/3Xw8au',
+        copyMsg: 'Ссылка на чат в Max была скопирована',
+    },
+
+    {
+        name   : 'WhatsApp',
+        link   : 'https://wa.clck.bar/79241188357',
+        img    : 'whatsapp.png',
+        text   : 'w.me/svetlana_mi6',
+        copyMsg: 'Аккаунт WhatsApp был скопирована',
     },
 
     {
@@ -21,11 +29,11 @@ const contacts: Array<IContact> =
     },
 
     {
-        name   : 'YouTube канал',
-        link   : 'https://clck.ru/39PsFK',
-        img    : 'youtube.png',
-        text   : 'Занимашки',
-        copyMsg: 'Ссылка на аккаунт в YouTube была скопирована',
+        name   : 'Telegram',
+        link   : 'https://t.me/Svetlana_Mi6',
+        img    : 'tg.png',
+        text   : 't.me/Svetlana_Mi6',
+        copyMsg: 'Аккаунт Telegram был скопирован',
     },
 ];
 

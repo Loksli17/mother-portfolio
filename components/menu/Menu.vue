@@ -142,17 +142,20 @@
 
         <div class="
             grid 
-            grid-cols-[40px_40px_40px] 
-            gap-[30px] 
+            grid-cols-[40px_40px_40px]
+            gap-[0px_30px] 
             w-1280:grid-cols-[30px_30px_30px] 
-            w-1280:gap-[20px] 
-            content-center
+            w-1280:gap-[0px_20px]
+            items-center
         ">
 
-            <ContactItem 
-                v-for="contact in contacts" 
-                :contact="contact"
-            />
+            <div 
+                v-for="(contact, index) in contacts" >
+                <ContactItem 
+                    v-if="index < 3"
+                    :contact="contact"
+                />
+            </div>
 
         </div>
 
