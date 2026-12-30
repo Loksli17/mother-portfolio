@@ -8,6 +8,7 @@ export interface IVideo
     file   : string;
     tags   : Array<string>;
     preview: string;
+    price  : string;
 }
 
 

@@ -58,7 +58,6 @@
         
         w-750:gap-[30px]
         w-750:py-[65px]
-        w-750:p-[30px]
 
         relative
         overflow-hidden
@@ -90,15 +89,13 @@
                 bg-default rounded-[7px]
                 w-max
 
-                w-1450:px-[35px]
-                w-1450:py-[19px]
                 w-1450:gap-[40px]
 
                 w-750:grid-cols-1
                 w-750:grid-flow-row
-                w-750:px-[22px]
                 w-750:py-[12px]
                 w-750:gap-[17px]
+            
             ">
 
                 <Tab 

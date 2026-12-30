@@ -59,6 +59,10 @@
 
             </div>
 
+            <div class="text-[18px] w-1024:text-[15px] ">
+                Цена: {{ video.price }} руб
+            </div>
+
         </div>
 
     </div>
