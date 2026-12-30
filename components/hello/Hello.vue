@@ -28,8 +28,8 @@
 
         <div class=" 
             grid 
-            auto-rows-max 
-            grid-rows-[max-content_1fr_max-content]
+            auto-rows-max
+            content-between
             pt-[130px]
             pl-[80px]
             pb-[80px]
@@ -49,47 +49,32 @@
             w-640:pr-[30px]
         ">
 
+            <PointsBox :cols-amount="7" :rows-amount="3"></PointsBox>
+
             <div>
-
-                <PointsBox :cols-amount="7" :rows-amount="3"></PointsBox>
-
                 <H2 :text="'Видеомонтаж'"></H2>
                 <H2 :text="'Графический дизайн'" class=" leading-10"></H2>
-
             </div>
 
 
-            <div class="grid auto-rows-max content-center gap-6 w-1024:gap-5">
+            <div>
 
-                <div>
+                <H3 :text="'Здравствуйте, меня зовут'"> </H3>
+                <H3 :text="'Светлана Мишина'" class="text-[#009CA6]"> </H3>
+            </div>
 
-                    <H3 :text="'Здравствуйте, меня зовут'"> </H3>
-                    <H3 :text="'Светлана Мишина'" class="text-[#009CA6]"> </H3>
-
-                </div>
-
+            <div>
                 <P :text="
                     'Я графический дизайнер и видеомонтажер с большим опытом создания видеороликов и рекламной продукции для бизнеса'
                 "></P>
-
+            </div>
+            
+            <div>
                 <A 
                     :href="contacts[0].link" 
                     :text="'Cвязаться'"
                 >
                 </A>
-
-            </div>
-
-
-            <div class=" 
-                font-medium 
-                text-[27px]
-
-                w-1280:text-[24px]
-                w-1024:text-[22px]
-                w-640:text-[20px] 
-            ">
-                г. Хабаровск
             </div>
 
         </div>

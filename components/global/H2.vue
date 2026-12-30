@@ -15,7 +15,7 @@
         font-bold 
         text-[54px] 
         
-        w-1280:text-[45px]
+        w-1520:text-[45px]
         w-1024:text-[35px]
         w-640:text-[30px]
     ">
