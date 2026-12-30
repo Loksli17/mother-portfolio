@@ -55,15 +55,16 @@
             grid 
             grid-cols-[440px_1fr_max-content] 
             w-1280:grid-cols-[385px_1fr_max-content] 
-            gap-10 
+            gap-16
             w-1024:grid-cols-1
+            pt-8
         ">
 
             <div class="
                 bg-white 
                 p-9 
                 rounded-[20px] 
-                grid 
+                grid
                 gap-12 
                 w-1024:gap-8 
                 w-1024:p-7

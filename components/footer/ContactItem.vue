@@ -19,13 +19,11 @@
         gap-6 
         w-1024:gap-4 
         w-640:grid-cols-[max-content] 
-        w-640:justify-center 
-        w-640:justify-items-center
     ">
 
         <div class="
-            p-3 
-            w-1024:p-2 
+            p-3
+            w-1024:p-2
             bg-default-60 
             rounded-md 
             w-1024:rounded 
@@ -36,13 +34,13 @@
 
             <ClientOnly>
 
-                <img class="w-[45px]" :src="useImgUrl(`contacts/${contact.img}`)" />
+                <img class="w-[50px] w-640:w-[30px]" :src="useImgUrl(`contacts/${contact.img}`)" />
 
             </ClientOnly>
 
         </div>
 
-        <div class="grid gap-2 w-640:justify-items-center">
+        <div class="grid gap-2">
 
             <h4 class=" 
                 font-semibold 
@@ -79,9 +77,8 @@
                 </a>
 
                 <div 
-                    class=" 
-                        py-1
-                        px-2 
+                    class="
+                        p-2
                         cursor-pointer 
                         rounded 
                         bg-default-60 
@@ -91,7 +88,7 @@
                     "
                     @click="copyToClipboard(contact.link, contact.copyMsg)"
                 >
-                    Copy
+                     <img class="w-[20px]" :src="useImgUrl(`copy.png`)" />
                 </div>
 
             </div>
