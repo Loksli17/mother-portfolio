@@ -88,7 +88,7 @@
                     "
                     @click="copyToClipboard(contact.link, contact.copyMsg)"
                 >
-                     <img class="w-[20px]" :src="useImgUrl(`copy.png`)" />
+                     <img class="w-[20px]" src="assets/img/copy.png"" />
                 </div>
 
             </div>

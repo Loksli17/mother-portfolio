@@ -5,7 +5,6 @@
     import Tab from '../example/Tab.vue';
 
     import BannerWrapper from '../example/Wrappers/BannerWrapper.vue';
-    import LogoWrapper   from '../example/Wrappers/LogoWrapper.vue';
     import VideoWrapper  from '../example/Wrappers/VideoWrapper.vue';
     
     import type { TabType } from '~/types';
@@ -16,7 +15,6 @@
     {
         'Banner': BannerWrapper,
         'Video' : VideoWrapper,
-        'Logo'  : LogoWrapper,
     };
 
     interface Tab
@@ -26,9 +24,8 @@
     }
 
     const tabs: Array<Tab> = [
-        {text: 'Видеоролики',       tabType: 'Video'}, 
-        {text: 'Визитки и баннеры', tabType: 'Banner'},
-        {text: 'Логотипы',          tabType: 'Logo'},
+        { text: 'Видеоролики',       tabType: 'Video' }, 
+        { text: 'Визитки и баннеры', tabType: 'Banner' },
     ];
     
     const activeTab    : Ref<TabType> = ref('Video');
