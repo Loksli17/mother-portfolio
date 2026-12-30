@@ -12,7 +12,8 @@
     }>()
 
 
-    let   root         = ref<HTMLDivElement | null>(null);
+    let root = ref<HTMLDivElement | null>(null);
+
     const year: number = new Date().getFullYear();
 
     let scrollToElement: (e: PointerEvent, ms?: number | undefined) => void;

@@ -3,18 +3,20 @@
 <script setup lang="ts">
 
     defineProps<{
-        text: string,
-        href: string
+        text: string
     }>();
+
+    defineEmits<{
+        'click-scroll': [PointerEvent],
+    }>()
 
 </script>
 
 
 <template>
 
-    <a 
-        :href="href" 
-        target="_blank"
+    <button  
+        @click="$emit('click-scroll', $event)"
         class=" 
             w-max
             bg-default 
@@ -35,6 +37,6 @@
         "
     > 
         {{ text }} 
-    </a>
+    </button>
 
 </template>

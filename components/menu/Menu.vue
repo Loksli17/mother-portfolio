@@ -46,9 +46,9 @@
     {
         window.addEventListener("resize", () => 
         {
-            if(!toggle.value) left.value = window.innerWidth;
+            if (!toggle.value) left.value = window.innerWidth;
 
-            if(window.innerWidth >= 1024)
+            if (window.innerWidth >= 1024)
             {
                 toggle.value = false;
             }
@@ -123,7 +123,7 @@
             <ClientOnly>
 
                 <LinkItem 
-                    @click-scroll="clickScroll" 
+                    @click-scroll="clickScroll"
                     v-for="(link, index) in links" 
                     :text="link" 
                     :index="index"

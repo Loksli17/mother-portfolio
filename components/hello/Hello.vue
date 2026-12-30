@@ -8,6 +8,19 @@
     import P        from '../global/P.vue';
     import contacts from '../../data/contacts';
 
+
+    let root = ref<HTMLDivElement | null>(null);
+        
+    onMounted(() => 
+    {
+        root = inject('root')!;
+    })
+    
+    const clickScroll = (e: PointerEvent, ms: number = 0) => 
+    {   
+        root.value!.children[root.value!.children.length - 1].scrollIntoView({ behavior: 'smooth' });
+    }
+
 </script>
  
 
@@ -58,7 +71,6 @@
 
 
             <div>
-
                 <H3 :text="'Здравствуйте, меня зовут'"> </H3>
                 <H3 :text="'Светлана Мишина'" class="text-[#009CA6]"> </H3>
             </div>
@@ -71,7 +83,7 @@
             
             <div>
                 <A 
-                    :href="contacts[0].link" 
+                    @click-scroll="clickScroll"
                     :text="'Cвязаться'"
                 >
                 </A>
@@ -120,12 +132,12 @@
         </div>
 
         <Circle :size="360" class="
-                bottom-[-220px] 
-                right-[-140px] 
-                w-1024:right-[-285px] 
-                w-1024:bottom-[-160px]
-                w-1024:opacity-30
-            " />
+            bottom-[-220px] 
+            right-[-140px] 
+            w-1024:right-[-285px] 
+            w-1024:bottom-[-160px]
+            w-1024:opacity-30
+        " />
 
     </div>
 
